@@ -1,0 +1,3 @@
+# Las fuentes de data/raw se verifican byte a byte con SHA-256 (data/raw/manifiesto_fuentes.csv) y tienen finales LF.
+# Sin esta regla, Git para Windows (core.autocrlf=true por defecto) los pasaría a CRLF al clonar y Bronce rechazaría la carga.
+data/raw/** -text

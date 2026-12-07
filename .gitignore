@@ -1,0 +1,27 @@
+# --- Entorno y credenciales ---
+.venv/
+.env
+*.env.local
+
+# --- Descargas completas del portal (cientos de MB; se regeneran con data/descargar_fuentes.py) ---
+data/raw/_descargas/
+# Carpetas de trabajo de la extracción: solo existen mientras corre o tras un fallo
+data/raw/_extraccion_nueva/
+data/raw/_anterior/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+mineria/_salidas_tmp/
+
+# --- Power BI: caché local del proyecto .pbip (el .pbix y el .pdf sí se versionan) ---
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf
+
+# --- Office / SO ---
+~$*
+*.tmp
+Thumbs.db
+*.stackdump
+.DS_Store
